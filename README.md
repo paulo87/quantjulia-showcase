@@ -1,11 +1,12 @@
-# 🚀 QuantJulia API - Showcase & Integration Examples
-
+# 
 Welcome to the **QuantJulia API Showcase**! This folder contains practical examples demonstrating how to seamlessly integrate our blazing-fast Markowitz Portfolio Optimization engine into your applications, using different programming languages.
 
 ## 🌟 Why use QuantJulia API?
 - **Speed & Precision**: Powered by Julia, JuMP, and Ipopt.
 - **Robust**: Handles singular covariance matrices and infeasible constraints.
 - **Ready-to-use**: Simply send your expected returns and covariance matrix, and get the optimal portfolio allocation back in milliseconds.
+
+> ⚡ **Try it out now!** We offer a free-tier version of the API on RapidAPI. You can test and integrate it directly with your own data here: [QuantJulia Portfolio Optimization API on RapidAPI](https://rapidapi.com/paulo87/api/quantjulia-portfolio-optimization)
 
 ---
 
